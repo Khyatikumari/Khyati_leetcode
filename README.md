@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0063-unique-paths-ii) |
+| [0068-text-justification](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0068-text-justification) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0396-rotate-function](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0396-rotate-function) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0058-length-of-last-word) |
+| [0068-text-justification](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0068-text-justification) |
 | [0115-distinct-subsequences](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0115-distinct-subsequences) |
 | [0301-remove-invalid-parentheses](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0678-valid-parenthesis-string) |
@@ -725,6 +727,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0068-text-justification](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/0068-text-justification) |
 | [1260-shift-2d-grid](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1914-cyclically-rotating-a-grid](https://github.com/Khyatikumari/Khyati_leetcode/tree/master/1914-cyclically-rotating-a-grid) |
